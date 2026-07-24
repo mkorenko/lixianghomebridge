@@ -1,0 +1,15 @@
+.gradle/
+.gradle-home/
+.android-home/
+.home/
+.tooling/
+.idea/
+local.properties
+build/
+app/build/
+relay/build/
+
+# Local diagnostics and distributable binaries
+*.log
+*.apk
+!gradle/wrapper/gradle-wrapper.jar
